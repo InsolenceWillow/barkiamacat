@@ -9,6 +9,10 @@ http://primestreams.tv:826/1368/gXwiagaXda/1317
 http://primestreams.tv:826/1368/gXwiagaXda/120409
 #EXTINF:-1 tvg-id="BBCAmerica.us",BBC America East (720p)
 http://primestreams.tv:826/1368/gXwiagaXda/1329
+#EXTINF:-1 tvg-id="BET.us",BET East (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/89162
+#EXTINF:-1 tvg-id="BETPacific.us",BET West (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/110898
 #EXTINF:-1 tvg-id="CMT.us",CMT East (1080p)
 http://primestreams.tv:826/1368/gXwiagaXda/1345
 #EXTINF:-1 tvg-id="ComedyCentral.us",Comedy Central East (720p)
@@ -51,6 +55,12 @@ http://primestreams.tv:826/1368/gXwiagaXda/1671
 http://primestreams.tv:826/1368/gXwiagaXda/119901
 #EXTINF:-1 tvg-id="IFC.us",IFC East (1080p)
 http://primestreams.tv:826/1368/gXwiagaXda/1579
+#EXTINF:-1 tvg-id="MGMPlus.us",MGM+ East (1080p)
+http://primestreams.tv:826/1368/gXwiagaXda/1360
+#EXTINF:-1 tvg-id="MGMPlusPacific.us",MGM+ West (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/110772
+#EXTINF:-1 tvg-id="MGMPlusHits.us",MGM+ Hits (1080p)
+http://primestreams.tv:826/1368/gXwiagaXda/98755
 #EXTINF:-1 tvg-id="MTV.us",MTV East (720p)
 http://primestreams.tv:826/1368/gXwiagaXda/1657
 #EXTINF:-1 tvg-id="MTVPacific.us",MTV West (720p)
@@ -61,6 +71,18 @@ http://primestreams.tv:826/1368/gXwiagaXda/110897
 http://primestreams.tv:826/1368/gXwiagaXda/1445
 #EXTINF:-1 tvg-id="ParamountNetwork.us",Paramount Network East (1080p)
 http://primestreams.tv:826/1368/gXwiagaXda/1434
+#EXTINF:-1 tvg-id="Showtime.us",Showtime East (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/1580
+#EXTINF:-1 tvg-id="ShowtimePacific.us",Showtime West (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/39223
+#EXTINF:-1 tvg-id="SHOxBET.us",SHOxBET East (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/90710
+#EXTINF:-1 tvg-id="SHOxBETPacific.us",SHOxBET West (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/110781
+#EXTINF:-1 tvg-id="ShowtimeFamilyZone.us",Showtime FamilyZone East (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/99421
+#EXTINF:-1 tvg-id="ShowtimeFamilyZonePacific.us",Showtime FamilyZone West (720p)
+http://primestreams.tv:826/1368/gXwiagaXda/110786
 #EXTINF:-1 tvg-id="SYFY.us",SYFY East (1080p)
 http://primestreams.tv:826/1368/gXwiagaXda/1270
 #EXTINF:-1 tvg-id="SYFYPacific.us",SYFY West (720p)
